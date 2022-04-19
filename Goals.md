@@ -1,4 +1,4 @@
-What You'll Be Doing to Earn This Superbadge: 
+## What You'll Be Doing to Earn This Superbadge: 
 1. Calculate Subscriber Churn Rate
 2. Display Churn by Tenure
 3. Calculate Subscriber Acquisition Costs
