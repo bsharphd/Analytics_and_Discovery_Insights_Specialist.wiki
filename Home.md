@@ -1,4 +1,4 @@
-# Welcome to the Analytics-and-Discovery-Insights-Specialist wiki!
+### Welcome to the Analytics-and-Discovery-Insights-Specialist wiki!
 
 In their wildest dreams, Arnas and Olivia Beattie never imagined the small, low-powered radio station they started 40 years ago would evolve into a national telecommunications company, Beattie Media and Broadcasting (Beattie Media). For many years, their remote town relied on distant stations for their entertainment and information. With this dependence came weak signals, if residents were lucky, and content that wasn’t specific to their community. Arnas and Olivia addressed these issues with their local radio station, followed by a television station soon after.
 
