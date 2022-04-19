@@ -9,6 +9,8 @@ To help them safeguard their revenue and profits, Arnas and Olivia are asking fo
 4. Add Churn Rate as the query name.
 5. Create a Churn Rate field which shows the percentage of subscribers who cancelled their service in a quarter. Beattie Media’s definition of churn is:
 
+![](https://github.com/bsharphd/Analytics-and-Discovery-Insights-Specialist/blob/main/churn_rate.png)
+
 * Churn Rate needs the data to be organized by quarterly subscriber activity (sign ups and cancellations). For example, using a projection such as, ActivityDate_Year and ActivityDate_Quarter can be used to group data by Subscription Date and Churn Date.
 * There are some quarters in the Beattie Subs file with only one type of activity, for example, no service sign ups, just cancellations. Keep this in mind as you group, cogroup, or union your data streams.
 * The calculation you're asked to create in this challange is tough, but Arnas and Olivia have confidence in you! Use the table in the above Churn Rate graphic to help you devise your formula for this challenge.
