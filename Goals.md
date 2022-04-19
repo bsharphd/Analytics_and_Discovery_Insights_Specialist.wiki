@@ -1,11 +1,11 @@
-## What You'll Be Doing to Earn This Superbadge: 
+### What You'll Be Doing to Earn This Superbadge: 
 1. Calculate Subscriber Churn Rate
 2. Display Churn by Tenure
 3. Calculate Subscriber Acquisition Costs
 4. Compare Churn to Subscriber CSATs 
 5. Deliver a Solution to Reduce Subscriber Attrition
 
-## Concepts Tested in This Superbadge
+### Concepts Tested in This Superbadge
 1. Translate business requirements into dashboard lenses 
 2. Configure a dashboard JSON file
 3. Use SAQL to access, analyze and format datasets for lenses and dashboards
