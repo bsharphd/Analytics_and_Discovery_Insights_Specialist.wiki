@@ -1,3 +1,4 @@
+### Requirements
 * Grab a pen and pencil. You may (absolutely should) want to jot down notes as you read the requirements.
 * There are many calculations and metrics for measuring and reporting churn rate. In the upcoming scenario and challenges, churn rate will be calculated as current quarter cancellations divided by current quarter subscribers.
 * Carefully follow the naming conventions as specified in the scenario for query names, field names, and projection names since they're used to validate the challenges.
