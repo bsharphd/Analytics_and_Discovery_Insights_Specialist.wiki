@@ -17,3 +17,5 @@ To help them safeguard their revenue and profits, Arnas and Olivia are asking fo
 2. Add a chart marker to the first quarter on your chart that's reporting a churn rate. It will be a hard-coded marker to help validation assess your solution.
 3. Save your dashboard as Beattie Media Executive Dashboard in the Beattie app.
 4. Your solution should follow this example.
+
+![](https://github.com/bsharphd/Analytics-and-Discovery-Insights-Specialist/blob/main/challenge_1.png)
