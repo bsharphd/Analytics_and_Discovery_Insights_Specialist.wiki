@@ -1,1 +1,107 @@
-d
+Compare Churn to Subscriber CSATs
+A sizable portion of Beattie Media’s subscriber base comes from their partnership with OEM manufacturers, which includes PC and television manufacturers, to name a few. These companies have agreed to carry Beattie Media’s app on their equipment to access streaming content on their devices.
+
+These subscribers were asked to rank their satisfaction (1 = Extremely Dissatisfied to 10 = Extremely Satisfied) with their streaming service. Arnas and Olivia are interested in seeing the regions and OEM manufacturers where low CSATs and low tenure are occurring.
+
+Locate the dashboard section labeled CHALLENGE 4 and replace it with two chart widgets.
+
+On the first chart add Beattie Survey as the query name.
+
+Calculate average Tenure using the Tenure field from the Beattie Subs dataset and average CSAT from using the CSAT field from the Beattie OEM Survey dataset.
+
+On the second chart add OEM as the query name.
+
+Group data from the Beattie OEM Survey dataset by the OEM field and add a count of rows measure, and display as a treemap chart.
+
+Confirm the treemap chart facets on selections from the pyramid chart.
+
+Add a chart marker to the Beattie Survey chart for the first state with the lowest average CSAT score. It will be a hard-coded marker to help validation assess your solution.
+
+Consider the information below as you develop your query.
+Every subscriber in the Beattie OEM Partners file has a minimum of one record in Beattie Subscribers.
+Beattie Media’s Account Managers are assigned to an OEM partner and oversees the relationship.
+Group the datasets using the Account Manager and Region fields.
+Round the output for CSAT and Tenure to whole numbers.
+Sort the results by CSAT scores in ascending order.
+Present your solution as a pyramid chart.
+Your solution should look similar to this example.
+
+A Pyramid chart displaying average CSAT and Tenure by region, and a treemap chart displaying subscribers grouped by OEM manufacturers.
+
+Deliver a Solution to Reduce Subscriber Attrition
+The investment bank Beattie Media hired suggests that contracts of at least 2 years can help with the image of more stable earnings and likely lead to renewals. Beattie Media hasn’t insisted on lengthy contracts because they know it’s a turnoff to their current and potential subscribers. Past promotions have bought Beattie Media a few extra months at best, but they haven’t discovered a winning pattern for longer tenure.
+
+You tell Arnas and Olivia about Einstein Discovery and its fast, accessible, and predictive insights. You lay out the expectation that this will be an iterative process. Arnas and Olivia agree and are excited to see what you come up with. You also tell them you’ll create a mock-up of how predictions and prescriptions from Einstein Discovery will appear on subscribers’ service records. Arnas and Olivia love this idea and would like this information to be on hand to assist their Customer Success Agents.
+
+Your task is to analyze the dataset and produce a predicted subscriber tenure.
+
+Create a story in Einstein Discovery
+Create an “Insights & Predictions” story in Manual mode using the Beattie Subs dataset to generate a goal to maximize subscriber tenure.
+Review all the fields used in the story and create a new story version by removing any fields which might be contributing to data leakage. Hint there is one field that should not be used in the predictive model because it is only populated when the record reaches the terminal state.
+Review any date field(s) used in the model. Should you be including the year? Consider any new records that will be scored with this model. Will the predictive model know how to handle the year? Consider focusing on “day of week” or “month of year”.
+Explore model metrics and make sure this model is good enough to be deployed.
+Deploy Einstein Discovery Prediction
+Once you have tuned the story, use these steps to deploy a new prediction and connect it to the Subscriber object.
+Name your prediction Predicted Tenure.
+Connect your prediction to the Subscriber object.
+Map all the fields from the story to the Subscriber object.
+Create a new Prediction Field and label it as Predicted Tenure.
+Select Contract and Payment Method as Action Variables.
+Review and Deploy the Model.
+Add Einstein Prediction Lightning Card to Subscriber Record Lightning Page
+Using the Lightning App Builder, Create a Record Page for the Subscriber Object
+Name the page Default.
+Choose Clone Salesforce Default Page and select Grouped View Default.
+Drag and drop the Einstein Predictions Lightning Component into the Right Side Panel
+In the Einstein Predictions setup panel, click in the search box under Prediction and choose Predicted Tenure.
+Activate the page and assign as Org Default for the Desktop.
+Add Prediction field to Subscriber List View
+Using Object Manager, navigate to the Subscriber Object and locate the Predicted Tenure field.
+Set the Field Level Security such that the field is visible to your profile.
+Navigate to the Subscriber Tab.
+Create a new List View Called All Subscribers.
+Include: Subscriber Name, Predicted Tenure and any other fields you wish to show up and save the list view.
+Notice the Predicted Tenure field is blank. This is because new predictions are only generated after a record is created or updated.
+View Predictions and Generate New Predictions
+Navigate to any Subscriber Record.
+Notice the prediction displayed in the lightning card.
+Make a change to one of the top predictive factors fields and save the record.
+Navigate back to the list view and verify you see a value for Predicted Tenure for the record which was updated.
+Note
+Note
+Before you begin the challenges, please review Tableau CRM and Einstein Discovery Insights Specialist: Trailhead Challenge Help.
+
+
+Ready to Tackle This Superbadge?
+You’ll be doing the work for this superbadge in your own hands-on org. Each superbadge has unique org requirements, configurations, licenses, and restrictions. Follow the steps in the Prework and Notes section carefully to set up a new org for this superbadge; this might involve installing a package into a new Trailhead Playground or signing up for a special Developer Edition org.
+
+To create a new Trailhead Playground now, click Launch. To create a special Developer Edition org, follow the steps in Prework and Notes.
+
+
+bsharphd@beattiemedia.de
+Created on 4/17/2022
+Complete each challenge to earn your superbadge
+1
+Quiz: Credential Security
+Answer questions about superbadge credentials and the Trailhead Credential and Certification Program. Please review the Superbadge Challenge Help article for information about the Salesforce Certification Program information and Superbadge Code of Conduct.
+
++500 points
+2
+Calculate Subscriber Churn Rate
+Create a line chart that displays quarterly churn rate.
+
+3
+Display Churn by Tenure
+Create a ratings chart that displays churn by tenure. Configure the chart to filter by length of tenure.
+
+4
+Calculate Subscriber Acquisition Costs
+Create a bar chart that displays subscriber revenue by state, and attrition costs spent to make up for lost subscribers.
+
+5
+Compare Churn to Subscriber CSATs
+Create two charts for subscribers acquired through original equipment manufacturer (OEM) relationships. The first chart will be a pyramid chart to display average CSAT scores and tenure by region. The second chart will be a treemap that displays the number of subscribers by OEM.
+
+6
+Deliver a Solution to Reduce Subscriber Attrition
+Note: The requirements for this challenge changed because of new functionality introduced in recent releases. Analyze a dataset, create a story, and add its prediction and prescriptions to a Salesforce object.
